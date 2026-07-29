@@ -1,0 +1,12 @@
+# Dependencies
+node_modules/
+
+# Test artifacts
+test-results/
+logs/
+*.log
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
